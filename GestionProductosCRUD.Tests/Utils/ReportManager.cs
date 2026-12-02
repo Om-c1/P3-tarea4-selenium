@@ -15,6 +15,28 @@ namespace GestionProductosCRUD.Tests.Utils
         public static string ReportsFolder => Path.Combine(SolutionRoot, "reports");
         public static string ScreenshotsFolder => Path.Combine(SolutionRoot, "screenshots");
 
+        public static void LimpiarEvidenciasPrevias()
+        {
+            lock (_lock)
+            {
+                if (Directory.Exists(ScreenshotsFolder))
+                {
+                    foreach (var file in Directory.GetFiles(ScreenshotsFolder, "*.png"))
+                    {
+                        File.Delete(file);
+                    }
+                }
+
+                if (Directory.Exists(ReportsFolder))
+                {
+                    foreach (var file in Directory.GetFiles(ReportsFolder, "*.html"))
+                    {
+                        File.Delete(file);
+                    }
+                }
+            }
+        }
+
         public static ExtentReports GetExtent()
         {
             lock (_lock)
@@ -33,7 +55,7 @@ namespace GestionProductosCRUD.Tests.Utils
                     _extent = new ExtentReports();
                     _extent.AttachReporter(spark);
                     _extent.AddSystemInfo("Aplicación", "GestionProductosCRUD (ASP.NET Core MVC)");
-                    _extent.AddSystemInfo("Navegador", "Google Chrome");
+                    _extent.AddSystemInfo("Navegador", "Microsoft Edge / Google Chrome");
                     _extent.AddSystemInfo("Framework", "Selenium WebDriver 4 + NUnit");
                 }
 

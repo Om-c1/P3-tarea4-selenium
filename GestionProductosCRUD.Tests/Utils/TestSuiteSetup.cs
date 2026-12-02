@@ -1,20 +1,19 @@
+using GestionProductosCRUD.Tests.Utils;
 using NUnit.Framework;
 
-namespace GestionProductosCRUD.Tests.Utils
+[SetUpFixture]
+public class TestSuiteSetup
 {
-    [SetUpFixture]
-    public class TestSuiteSetup
+    [OneTimeSetUp]
+    public void GlobalSetup()
     {
-        [OneTimeSetUp]
-        public void GlobalSetup()
-        {
-            ReportManager.GetExtent();
-        }
+        ReportManager.LimpiarEvidenciasPrevias();
+        ReportManager.GetExtent();
+    }
 
-        [OneTimeTearDown]
-        public void GlobalTearDown()
-        {
-            ReportManager.Flush();
-        }
+    [OneTimeTearDown]
+    public void GlobalTearDown()
+    {
+        ReportManager.Flush();
     }
 }

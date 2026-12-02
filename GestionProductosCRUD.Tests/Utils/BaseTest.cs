@@ -115,8 +115,9 @@ namespace GestionProductosCRUD.Tests.Utils
                     Test.Warning($"Resultado: {status}", media);
                 }
             }
-            finally
+           finally
             {
+                ReportManager.Flush();
                 Driver?.Quit();
                 Driver?.Dispose();
             }
