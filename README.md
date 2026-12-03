@@ -14,7 +14,7 @@ Proyecto individual de automatización de pruebas funcionales End-to-End (E2E) p
 | **Asignatura** | Programación III – Módulo 6. Pruebas de Software (Tarea 4 - Pruebas Automatizadas con Selenium) |
 | **Repositorio GitHub** | https://github.com/Om-c1/P3-tarea4-selenium |
 | **Tablero de Historias (Jira)** | https://omstcr.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none&atlOrigin=eyJpIjoiMzAwMjAyZDU3NzcyNDU5ZGFhNmNjYWZlM2Y3NjBlODEiLCJwIjoiaiJ9 |
-| **Video Demostrativo** |  |
+| **Video Demostrativo** | https://youtu.be/GWdakGCHNOo |
 | **Reporte HTML Generado** | [`reports/reporte.html`](./reports/reporte.html) |
 | **Capturas Automáticas** | [`screenshots/`](./screenshots/) |
 
